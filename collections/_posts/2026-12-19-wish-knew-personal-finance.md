@@ -3,7 +3,7 @@ title: "Everything I Wish I Knew About Personal Finance at 22"
 layout: post
 authors: ['tyler']
 categories: ["Personal Finance"]
-excerpt_full: false
+excerpt_full: true
 ---
 
 [Disclaimer: The following is not financial advice; it’s a letter to my past self. For advice on your own situation, speak to a financial advisor.]
