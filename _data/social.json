@@ -1,8 +1,8 @@
 [
   {
-    "name": "Twitter",
-    "link": "https://twitter.com/TylerAYoung",
-    "image": "/assets/images/twitter.svg"
+    "name": "Bluesky",
+    "link": "https://bsky.app/profile/tylerayoung.com",
+    "image": "https://simpleicons.org/icons/bluesky.svg"
   },
   {
     "name": "Mastodon",

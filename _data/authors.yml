@@ -1,6 +1,7 @@
 tyler:
   name: 'Tyler Young'
   image: 'assets/images/author/tyler-young.jpg'
-  twitter: '@TylerAYoung'
+  bluesky_url: 'https://bsky.app/profile/tylerayoung.com'
+  bluesky_username: '@tylerayoung.com'
   mastodon_url: 'https://fosstodon.org/web/@tylerayoung'
   mastodon_username: '@tylerayoung@fosstodon.org'
