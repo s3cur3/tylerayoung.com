@@ -3,6 +3,7 @@ title: "Everything I Wish I Knew About Personal Finance at 22"
 layout: post
 authors: ['tyler']
 categories: ["Personal Finance"]
+image: /assets/images/fish.jpg
 excerpt_full: true
 ---
 

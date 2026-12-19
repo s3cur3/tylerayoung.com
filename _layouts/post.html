@@ -23,7 +23,7 @@ layout: default
 </div>
 
 {% if page.image %}
-  <img {% imagesize post.image:props %} src="{{ page.image }}" />
+  <img {% imagesize post.image:props %} src="{{ page.image }}" style="max-height: 1000px; width: auto; margin: auto;" />
 
   {% if page.image_credit %}
     <p class="mt-2 text-sm text-gray-400 text-center">{{ page.image_credit }}</p>
