@@ -10,7 +10,7 @@ description: Professional software engineer, amateur photographer and father
 <main class="py-6 blog-listing">
   {% for post in paginator.posts %}
   <div class="mb-12">
-    {% include summary.html post=post %}
+    {% include summary.html post=post eager=forloop.first %}
   </div>
   {% endfor %}
 </main>

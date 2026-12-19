@@ -1,3 +1,4 @@
+{% if include.eager %}{% assign img_loading = "eager" %}{% else %}{% assign img_loading = "lazy" %}{% endif %}
 {% if post.layout == "photos" && post.image %}
   <div class="flex flex-col md:flex-row w-full">
     <div class="md:mr-4 mb-2 md:mb-0 md:w-4/12 ">
@@ -10,18 +11,18 @@
     <div class="md:mr-4 md:w-4/12 ">
       <div class="text-base font-light text-gray-800 post-excerpt">
         {% if post.gallery %}
-          {% include gallery.html folder=post.gallery exclude=post.image id=post.id %}
+          {% include gallery.html folder=post.gallery exclude=post.image id=post.id loading=img_loading %}
         {% endif %}
       </div>
     </div>
 
     <div class="flex-1">
       <a class="bg-gray-100 glightbox" href="{{ post.image | relative_url }}" data-gallery="gallery-{{ post.id }}">
-        <img width="100%" class="featured mb-3 hover:opacity-80 transition duration-300 ease-in-out" alt="{{ post.title }}" src="{{ post.image | relative_url }}" {% imagesize post.image:props %} />
+        <img loading="{{ img_loading }}" decoding="async" width="100%" class="featured mb-3 hover:opacity-80 transition duration-300 ease-in-out" alt="{{ post.title }}" src="{{ post.image | relative_url }}" {% imagesize post.image:props %} />
       </a>
       <div class="text-base font-light text-gray-800 post-excerpt">
         {% if post.excerpt_full %}
-          {{ post.content }}
+          {{ post.content | replace: '<img ', '<img loading="lazy" decoding="async" ' }}
         {% elsif post.summary %}
           {{ post.summary }}
         {% else %}
@@ -40,7 +41,7 @@
           {% assign filenameparts = post.image | split: "/" %}
           {% assign filename = filenameparts | last %}
           {% assign thumb = site.thumbsurl | append: filename %}
-          <img {% imagesize thumb:props %} class="rounded mb-3 hover:opacity-80 transition duration-300 ease-in-out" alt="{{ post.title }}" src="{{ thumb }}"/>
+          <img loading="{{ img_loading }}" decoding="async" {% imagesize thumb:props %} class="rounded mb-3 hover:opacity-80 transition duration-300 ease-in-out" alt="{{ post.title }}" src="{{ thumb }}"/>
         </a>
       {% endif %}
     </div>
@@ -50,7 +51,7 @@
 
       <div class="text-base font-light text-gray-800 mb-4 post-excerpt prose">
         {% if post.excerpt_full %}
-          {{ post.content }}
+          {{ post.content | replace: '<img ', '<img loading="lazy" decoding="async" ' }}
         {% elsif post.summary %}
           {{ post.summary }}
           <a href="{{ post.url | relative_url }}" class="text-green-600 hover:text-blue-800 transition duration-300 ease-in-out underline">Continue reading&hellip;</a>
