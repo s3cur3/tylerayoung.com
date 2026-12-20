@@ -15,6 +15,8 @@ In my case, I was trying to create a little preferences window in SwiftUI, so ne
 2.  …containing an [`NSHostingController`](https://developer.apple.com/documentation/swiftui/nshostingcontroller#) (i.e., an AppKit view controller used to host a SwiftUI view hierarchy—this is the AppKit equivalent of UIKit’s [`UIHostingController`](https://developer.apple.com/documentation/swiftui/uihostingcontroller#))
 3.  …whose root was my SwiftUI `View`
 
+<!--more-->
+
 Here’s what that looks like:
 
 ```swift

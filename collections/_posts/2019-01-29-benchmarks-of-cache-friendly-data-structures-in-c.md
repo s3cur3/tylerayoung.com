@@ -14,6 +14,8 @@ This post was inspired by Chandler Carruth’s CppCon 2016 talk, “[High Perfor
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/vElZc6zSIXM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+<!--more-->
+
 Three clever containers from LLVM
 ---------------------------------
 

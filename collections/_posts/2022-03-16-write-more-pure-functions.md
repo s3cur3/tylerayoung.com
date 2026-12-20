@@ -11,6 +11,8 @@ Let me begin by saying: you probably shouldn’t read this. You have a limited a
 
 You can, and should, extend your [functional core](https://www.destroyallsoftware.com/screencasts/catalog/functional-core-imperative-shell) ever outward toward the edges of your system.
 
+<!--more-->
+
 ## An intuitive definition of pure functions
 
 If you've been around programming for awhile, you're probably familiar with the definition of a pure function as one that fulfills two criteria:

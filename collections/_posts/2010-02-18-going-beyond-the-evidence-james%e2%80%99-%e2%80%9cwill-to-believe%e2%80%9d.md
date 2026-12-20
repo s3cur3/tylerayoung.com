@@ -10,6 +10,8 @@ summary: In his essay “The Will to Believe,” William James argues that in sp
 
 In his essay “The Will to Believe,” William James argues that in special cases, a person is justified in believing a hypothesis which has positive implications for the believer but is not necessarily supported by sufficient evidence.
 
+<!--more-->
+
 James begins by describing what he calls a genuine option—that is, a situation in which he holds that it is acceptable for us to believe a hypothesis without sufficient evidence. The criteria of a genuine option that he describes are thus:
 
 1)      The choice presented must be “living.” That is, this must be a situation in which the would-be believer could conceivably believe one of a number of different propositions. If a certain proposition is completely unbelievable (in a very literal sense) to the would-be believer, there is no reason to consider it (James 102).

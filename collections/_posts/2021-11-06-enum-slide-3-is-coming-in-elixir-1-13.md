@@ -27,6 +27,8 @@ A “slide” or “rotate” occurs when the user selects some number of elemen
 
 Without the named algorithm, the easiest way to do this is to make 3 calls to `Enum.slice/3` (one at the insertion point, one at the start of the selected range, and one at the end of the selected range), then rejoin your 4 chunks. It’s easy to get the index math wrong, and it’s even harder for readers of your code to grasp what’s going on… and it’s also substantially slower than [the implementation that’s in 1.13](https://hexdocs.pm/elixir/1.13.0-rc.0/Enum.html#slide/3).
 
+<!--more-->
+
 [A number of other languages](https://twitter.com/code_report/status/1419900906062204939) have a rotate algorithm, though it’s still somewhat uncommon. I found [Dave Abrahams’ comments](https://forums.swift.org/t/proposal-implement-a-rotate-algorithm-equivalent-to-std-rotate-in-c/491/2) valuable when this was discussed for inclusion in Swift.
 
 This is the kind of algorithm that, when I first heard about it, I didn’t have any immediate use cases, but merely by being aware of its existence, I started seeing over time.

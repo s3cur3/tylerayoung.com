@@ -14,6 +14,8 @@ This post is an attempt to lay out my philosophy on how we should be designing G
 
 I draw a lot of inspiration here from lessons that the object-oriented community has learned the hard way. As a recovering C++ developer, I spent a long time thinking about how to test object-oriented systems, and I came along for the ride over the last decade or so as C++ and other OOP-y languages (yes, I know, C++ is “multi-paradigm,” don’t @ me) drew a ton of lessons from functional programming. I’ve seen how those ideas improved the design of our classes and object-oriented systems.
 
+<!--more-->
+
 But first, you’re probably wondering:
 
 What could OOP possibly teach Elixir developers?

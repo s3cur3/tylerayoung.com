@@ -7,6 +7,8 @@ layout: post
 
 We ran into a situation at work where we needed to move our SVN repo from an old Linux server (running Ubuntu 10.04, in 2017!!) to a shiny new cloud instance.
 
+<!--more-->
+
 [Jump to the TL;DR](#instructions)
 
 Dear God, don’t do this

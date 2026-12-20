@@ -18,6 +18,8 @@ That service now has a name and a [web site](https://www.sitemonitor.dev) (yay!)
 
 I thought I'd share a bit about how I came to the name, and some of the challenges I ran into getting there.
 
+<!--more-->
+
 If you've never tried to name a service, it's kind of miserable. You're putting your blood, sweat, and tears out into the world, and you have 2-4 words with which to pique someone's attention enough to get them to look deeper into what you're offering. The perfect name will:
 
 1. Communicate what your thing is or does

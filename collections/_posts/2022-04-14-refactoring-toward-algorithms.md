@@ -11,6 +11,8 @@ Algorithms give a name to a kind of data transformation. They're the building bl
 
 Take `map`, a core concept in functional programming. It takes a collection of things and applies a transformation to each element individually, producing a collection of new things.
 
+<!--more-->
+
 Do we _really_ need `map`, though, when we already have `reduce`? Why not write:
 
 ```elixir

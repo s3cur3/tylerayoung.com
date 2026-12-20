@@ -7,6 +7,8 @@ layout: post
 
 Here are my highlights from Andre Alexandrescu’s _Modern C++ Design: Generic Programming and Design Patterns Applied_.
 
+<!--more-->
+
 1.  Policy-Based Class Design
     *   **Overview**:  
         

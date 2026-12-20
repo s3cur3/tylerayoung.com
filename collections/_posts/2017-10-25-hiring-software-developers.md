@@ -19,6 +19,8 @@ At a high level, our interview process looked like this:
 3.  A small set of “homework” problems—problems that are characteristic of the most difficult type of work they’d be doing, with a definite right answer (or set of right answers).
 4.  A phone interview with the top performers on the “homework” questions.
 
+<!--more-->
+
 Let me break down how we handled each of these stages…
 
 The call for applications

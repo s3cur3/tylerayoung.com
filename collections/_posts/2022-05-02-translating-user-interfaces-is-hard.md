@@ -31,6 +31,8 @@ Perfect translation for every language, solved! (Assuming our translators are go
 
 That is, well, until we start to use it a bit...
 
+<!--more-->
+
 ## Prologue: How hard could this be?
 
 Suppose we laid out a title bar with a button in a single line. On phones, that means we're limited to the device width for certain layouts. This works fine in English:

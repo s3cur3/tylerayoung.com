@@ -4,7 +4,6 @@ layout: post
 authors: ['tyler']
 categories: ["Personal Finance"]
 image: /assets/images/fish.jpg
-excerpt_full: true
 ---
 
 [Disclaimer: The following is not financial advice; it’s a letter to my past self. For advice on your own situation, speak to a financial advisor.]

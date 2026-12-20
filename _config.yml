@@ -3,6 +3,7 @@ permalink: pretty
 title: "Tyler A. Young’s Blog"
 collections_dir: collections
 markdown: kramdown
+excerpt_separator: <!--more-->
 highlighter: rouge
 domain: https://tylerayoung.com
 

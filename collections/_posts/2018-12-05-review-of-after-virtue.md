@@ -9,6 +9,8 @@ _After Virtue_ was one of the most challenging things I’ve read in awhile, bot
 
 (Rather than recapping the full content of the book here, I’ll cover the main argument only, and refer the reader to [my complete notes](/2018/12/01/notes-on-after-virtue/) for more. If you’re pressed for time, I consider chapters 2-5 and 12 important, but only chapters 14, 15, 17, and 19 essential. The rest are interesting, but somewhat tangential.)
 
+<!--more-->
+
 ## Virtue ethics in a nutshell
 
 Fundamentally, virtue ethics says that what our ethics should be concerned with cultivating the virtues—positive qualities we should be striving for—rather than coming up with rules for what _not_ to do.

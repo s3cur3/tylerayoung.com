@@ -14,6 +14,8 @@ At the same time, though, there’s a worthwhile distinction to be drawn between
 
 Titus Winters of Google [described](https://www.youtube.com/watch?v=tISy7EJQPzI) software engineering as “programming integrated over time”—that is, programming that’s built to last.
 
+<!--more-->
+
 In my own work, I run into this all the time. A “programmer” will say things like “it worked when I wrote it!”… but they didn’t:
 
 *   write any tests for it (to make sure it continues to work in the future, or works on other machines)

@@ -12,6 +12,8 @@ The first half is a sort of historical overview of both the mind-brain dilemma a
 
 For a cool demonstration of weak emergence, check out [Conway’s Game of Life](http://www.bitstorm.org/gameoflife/).
 
+<!--more-->
+
 <hr>
 
 The radical difference between the mind and the physical material of the universe has intrigued many philosophers throughout history. Mental “stuff”—thoughts, beliefs, morals, and so on—appear so wildly different from rocks and plants and bodies that many have gone so far as to declare that the material cannot produce the mental. René Descartes, one of the most famous of these so-called dualists, believed the mind to be an immaterial entity outside the physical world, in contrast to the body, which he thought of as a sort of mechanical entity obeying the laws of physics. Few intellectuals today are willing to make such a leap, however. With little exception, we now live in a monist world (where monism is a subdomain of the general materialist belief that the mind is based in matter); we believe that physical things give rise to mental things, even in instances where it is presently unclear how they do so.

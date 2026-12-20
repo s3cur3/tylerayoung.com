@@ -3,7 +3,6 @@ title: "Open Sourcing Jump's Credo Checks"
 layout: post
 authors: ['tyler']
 categories: ["Programming", "Functional Programming", "Elixir"]
-excerpt_full: true
 ---
 
 A good portion of my job on the developer experience team at Jump is focused on improving code quality, and writing Credo[¹](#1-what-is-credo) checks is a significant part of that.

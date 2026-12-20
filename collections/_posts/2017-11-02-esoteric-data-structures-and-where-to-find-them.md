@@ -7,6 +7,8 @@ categories: ["Programming", "Computer Science", "Cpp", "Conference Talks"]
 
 This is a summary of [the CppCon 2017 talk given by Allan Deutsch](https://www.youtube.com/watch?v=-8UZhDjgeZU).
 
+<!--more-->
+
 [Slot map](https://www.youtube.com/watch?v=-8UZhDjgeZU&t=36s)
 -------------------------------------------------------------
 

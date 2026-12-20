@@ -9,6 +9,8 @@ These are my (extremely lengthy) notes on [Alastair MacIntyre’s _After Virtue_
 
 [My own thoughts on the book are here](/2018/12/05/review-of-after-virtue/). (As much as possible, I’ve avoided editorialising in the notes.)
 
+<!--more-->
+
 *   Chapter 2: The Nature of Moral Disagreement Today and the Claims of Emotivism
     *   Moral arguments tend to talk past each other: consider pro-choice vs pro-life, libertarianism vs socialism, pacifism vs “_si vis pacem_”-ism;
     *   All can be argued in coherent, logically valid ways, and you can only argue back to the premises

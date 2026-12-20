@@ -14,6 +14,8 @@ While the standard doesn’t _require_ vectors to have any particular initial `c
 3.  Grow to a pair of elements on the second push
 4.  Grow at something vaguely resembling exponential on subsequent pushes
 
+<!--more-->
+
 Here’s [a Compiler Explorer sample](https://godbolt.org/z/GnhGd1) to check this behavior on various compilers (adapted from [metamorphosis’ answer on StackOverflow](https://stackoverflow.com/a/36371057/1417451)):
 
 ```cpp

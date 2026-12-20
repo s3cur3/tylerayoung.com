@@ -8,6 +8,8 @@ image: /assets/images/game-programming-patterns.jpg
 
 _[Game Programming Patterns](http://gameprogrammingpatterns.com)_ is a game developer’s guide to the design patterns most often useful in that domain. You can [read it online](http://gameprogrammingpatterns.com/contents.html) for free.
 
+<!--more-->
+
 - [Chapter 1: Intro](#chapter-1-intro)
 - [Design Patterns Revisited](#design-patterns-revisited)
   - [Chapter 2: The Command Pattern](#chapter-2-the-command-pattern)

@@ -9,6 +9,8 @@ image: "/assets/images/2018-12-09-17.36.58-benjamin-finger-in-icing.jpg"
 
 Elixir’s GenServers are great. Their fault tolerance makes them a natural choice for situations where you need to store some state over time in a resilient way. They’re not without their gotchas, though. In particular, it’s quite easy to fall into traps with respect to scheduling work within the GenServer’s process.
 
+<!--more-->
+
 Consider this toy example:
 
 ```elixir

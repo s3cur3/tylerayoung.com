@@ -12,6 +12,8 @@ Clang and GCC (and others) support function attributes `__attribute__((const))` 
 
 The **_gigantic_** asterisk on that simplified explanation of `__attribute__((const))` is that pointers and references—even const pointers and references!—are disallowed if the memory they reference can change between successive invocations of the function.
 
+<!--more-->
+
 Consider:
 
 ```cpp

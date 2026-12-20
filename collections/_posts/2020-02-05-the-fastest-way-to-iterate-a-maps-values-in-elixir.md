@@ -12,6 +12,9 @@ The candidates to consider are:
 *   Use `Enum.map/2` and just pick out the values, ignoring the key
 *   Use `Map.values/1` and pipe the resulting list into `Enum.map/2`
 
+<!--more-->
+
+
 I put together the following [Benchfella](https://github.com/alco/benchfella) microbenchmark:
 
 ```elixir
