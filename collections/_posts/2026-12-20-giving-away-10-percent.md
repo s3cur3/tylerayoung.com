@@ -61,6 +61,8 @@ If you want to read more about both the problem and the opportunity, I really li
 
 If you’ve never given away money, I recommend starting small. Commit to giving away just 1% this year. (That’s $83/month if you make $100k.) Research the most effective charities on [GiveWell](https://www.givewell.org) or [The Life You Can Save](https://www.thelifeyoucansave.org). I feel confident your life won’t be worse if you give away 1%, and you might just feel a lot better.
 
+And if you already have your own giving practice, whether your philosophy matches mine or not, I‘ve got nothing but respect for that. I‘d never discourage giving to any good cause.
+
 ## Afterword
 
 It is deeply uncomfortable for me to discuss giving like this. I’ve heavily internalized Jesus’ direction to “let your giving be in secret.” But research has [shown](https://siepr.stanford.edu/publications/working-paper/brother-can-you-spare-dime-peer-effects-charitable-solicitation) that people’s charitable tendencies are heavily influenced by what they perceive their peers to be giving. Being more open about this stuff is the best way to increase overall giving and thus improve the world beyond what I can do myself.
